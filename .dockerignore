@@ -1,0 +1,9 @@
+backend/data/
+backend/target/
+projects/*.kingraph.json
+projects/*.json
+frontend/node_modules/
+frontend/dist/
+.git/
+.env
+.env.*

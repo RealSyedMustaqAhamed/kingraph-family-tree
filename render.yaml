@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: kingraph-family-tree
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: H2_CONSOLE_ENABLED
+        value: "false"
+      - key: KINGRAPH_DB_PATH
+        value: "/var/data/familytree"
+      - key: KINGRAPH_PROJECTS_DIR
+        value: "/var/data/projects"
+      - key: KINGRAPH_ACCESS_CODE
+        sync: false
+    disk:
+      name: kingraph-private-data
+      mountPath: /var/data
+      sizeGB: 1

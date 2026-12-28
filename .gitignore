@@ -1,0 +1,23 @@
+# Private family tree data & local databases (NEVER commit)
+backend/data/
+*.mv.db
+*.trace.db
+*.lock.db
+projects/*.kingraph.json
+projects/*.json
+
+# Build outputs & dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local environment & IDE files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
